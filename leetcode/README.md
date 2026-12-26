@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0507-perfect-number) |
 | [1635-number-of-good-pairs](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1635-number-of-good-pairs) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/2106-find-greatest-common-divisor-of-array) |
+| [2556-convert-the-temperature](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/2556-convert-the-temperature) |
 ## Array
 |  |
 | ------- |
