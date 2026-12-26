@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0204-count-primes) |
 | [0507-perfect-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0507-perfect-number) |
 | [1635-number-of-good-pairs](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1635-number-of-good-pairs) |
+| [2032-largest-odd-number-in-string](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/2032-largest-odd-number-in-string) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/2106-find-greatest-common-divisor-of-array) |
 | [2556-convert-the-temperature](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/2556-convert-the-temperature) |
 ## Array
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0434-number-of-segments-in-a-string](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0434-number-of-segments-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0459-repeated-substring-pattern) |
 | [0782-jewels-and-stones](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0782-jewels-and-stones) |
+| [2032-largest-odd-number-in-string](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/2032-largest-odd-number-in-string) |
 ## Two Pointers
 |  |
 | ------- |
@@ -75,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0455-assign-cookies](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0455-assign-cookies) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1966-frequency-of-the-most-frequent-element) |
+| [2032-largest-odd-number-in-string](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/2032-largest-odd-number-in-string) |
 ## Sorting
 |  |
 | ------- |
