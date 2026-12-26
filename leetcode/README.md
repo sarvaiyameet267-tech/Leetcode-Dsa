@@ -8,10 +8,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0009-palindrome-number) |
 | [0204-count-primes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0204-count-primes) |
 | [0507-perfect-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0507-perfect-number) |
+| [1635-number-of-good-pairs](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1635-number-of-good-pairs) |
 ## Array
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0204-count-primes) |
+| [1635-number-of-good-pairs](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1635-number-of-good-pairs) |
 ## Enumeration
 |  |
 | ------- |
@@ -32,4 +34,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0204-count-primes) |
+## Hash Table
+|  |
+| ------- |
+| [1635-number-of-good-pairs](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1635-number-of-good-pairs) |
+## Counting
+|  |
+| ------- |
+| [1635-number-of-good-pairs](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1635-number-of-good-pairs) |
 <!---LeetCode Topics End-->
