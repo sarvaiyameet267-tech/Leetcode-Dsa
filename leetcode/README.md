@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0434-number-of-segments-in-a-string](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0434-number-of-segments-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0459-repeated-substring-pattern) |
 | [0782-jewels-and-stones](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0782-jewels-and-stones) |
+| [0812-rotate-string](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0812-rotate-string) |
 | [2032-largest-odd-number-in-string](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/2032-largest-odd-number-in-string) |
 ## Two Pointers
 |  |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0459-repeated-substring-pattern) |
+| [0812-rotate-string](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0812-rotate-string) |
 ## Z Algorithm
 |  |
 | ------- |
