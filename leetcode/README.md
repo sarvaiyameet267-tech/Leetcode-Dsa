@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0014-longest-common-prefix) |
 | [0204-count-primes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0204-count-primes) |
 | [0414-third-maximum-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0448-find-all-numbers-disappeared-in-an-array) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0014-longest-common-prefix) |
 | [0434-number-of-segments-in-a-string](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0434-number-of-segments-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0459-repeated-substring-pattern) |
 | [0782-jewels-and-stones](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0782-jewels-and-stones) |
@@ -112,4 +114,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1966-frequency-of-the-most-frequent-element) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
