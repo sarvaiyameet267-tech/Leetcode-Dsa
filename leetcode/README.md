@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0014-longest-common-prefix) |
 | [0205-isomorphic-strings](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0242-valid-anagram) |
+| [0344-reverse-string](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0344-reverse-string) |
 | [0434-number-of-segments-in-a-string](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0434-number-of-segments-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0451-sort-characters-by-frequency) |
 | [0459-repeated-substring-pattern](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0459-repeated-substring-pattern) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0344-reverse-string](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0455-assign-cookies) |
 ## Greedy
 |  |
