@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0014-longest-common-prefix) |
 | [0204-count-primes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0204-count-primes) |
 | [0414-third-maximum-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0414-third-maximum-number) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0001-two-sum) |
 | [0205-isomorphic-strings](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0242-valid-anagram) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0448-find-all-numbers-disappeared-in-an-array) |
