@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0014-longest-common-prefix) |
 | [0204-count-primes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0204-count-primes) |
+| [0217-contains-duplicate](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0217-contains-duplicate) |
 | [0414-third-maximum-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0455-assign-cookies) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0001-two-sum) |
 | [0205-isomorphic-strings](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0205-isomorphic-strings) |
+| [0217-contains-duplicate](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0242-valid-anagram) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0448-find-all-numbers-disappeared-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0451-sort-characters-by-frequency) |
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0242-valid-anagram) |
 | [0414-third-maximum-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0414-third-maximum-number) |
 | [0451-sort-characters-by-frequency](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0451-sort-characters-by-frequency) |
