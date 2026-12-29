@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0455-assign-cookies) |
+| [0485-max-consecutive-ones](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0485-max-consecutive-ones) |
 | [1635-number-of-good-pairs](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1635-number-of-good-pairs) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1878-check-if-array-is-sorted-and-rotated) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1966-frequency-of-the-most-frequent-element) |
