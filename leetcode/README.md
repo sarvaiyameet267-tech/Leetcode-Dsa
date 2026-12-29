@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0189-rotate-array) |
 | [0204-count-primes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0204-count-primes) |
+| [0268-missing-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0268-missing-number) |
 | [0507-perfect-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0507-perfect-number) |
 | [1013-fibonacci-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1013-fibonacci-number) |
 | [1635-number-of-good-pairs](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1635-number-of-good-pairs) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0189-rotate-array) |
 | [0204-count-primes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0448-find-all-numbers-disappeared-in-an-array) |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0448-find-all-numbers-disappeared-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0451-sort-characters-by-frequency) |
 | [0782-jewels-and-stones](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0782-jewels-and-stones) |
@@ -115,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0414-third-maximum-number) |
 | [0451-sort-characters-by-frequency](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0455-assign-cookies) |
@@ -139,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0268-missing-number) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1966-frequency-of-the-most-frequent-element) |
 ## Sliding Window
 |  |
@@ -180,4 +185,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1013-fibonacci-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1013-fibonacci-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0268-missing-number) |
 <!---LeetCode Topics End-->
