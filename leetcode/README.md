@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0009-palindrome-number) |
+| [0189-rotate-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0189-rotate-array) |
 | [0204-count-primes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0204-count-primes) |
 | [0507-perfect-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0507-perfect-number) |
 | [1013-fibonacci-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1013-fibonacci-number) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0014-longest-common-prefix) |
 | [0169-majority-element](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0169-majority-element) |
+| [0189-rotate-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0189-rotate-array) |
 | [0204-count-primes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0217-contains-duplicate) |
 | [0414-third-maximum-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0414-third-maximum-number) |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0125-valid-palindrome) |
+| [0189-rotate-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0455-assign-cookies) |
 ## Greedy
