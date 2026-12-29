@@ -10,4 +10,3 @@ class Solution:
                 maxnumber=number
                 maxl=value
         return maxnumber
-
