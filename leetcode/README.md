@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1878-check-if-array-is-sorted-and-rotated) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1966-frequency-of-the-most-frequent-element) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/2106-find-greatest-common-divisor-of-array) |
+| [2271-rearrange-array-elements-by-sign](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/2271-rearrange-array-elements-by-sign) |
 ## Enumeration
 |  |
 | ------- |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0455-assign-cookies) |
+| [2271-rearrange-array-elements-by-sign](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/2271-rearrange-array-elements-by-sign) |
 ## Greedy
 |  |
 | ------- |
@@ -199,4 +201,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0268-missing-number) |
+## Simulation
+|  |
+| ------- |
+| [2271-rearrange-array-elements-by-sign](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/2271-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
