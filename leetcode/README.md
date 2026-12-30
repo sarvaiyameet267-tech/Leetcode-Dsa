@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0015-3sum) |
+| [0018-4sum](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0026-remove-duplicates-from-sorted-array) |
 | [0054-spiral-matrix](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0073-set-matrix-zeroes) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0015-3sum) |
+| [0018-4sum](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0189-rotate-array) |
@@ -131,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0015-3sum) |
+| [0018-4sum](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0018-4sum) |
 | [0169-majority-element](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0242-valid-anagram) |
