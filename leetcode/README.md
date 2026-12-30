@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0026-remove-duplicates-from-sorted-array) |
+| [0054-spiral-matrix](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0054-spiral-matrix) |
 | [0169-majority-element](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0169-majority-element) |
 | [0189-rotate-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0189-rotate-array) |
 | [0204-count-primes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0204-count-primes) |
@@ -204,5 +205,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0054-spiral-matrix) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/2271-rearrange-array-elements-by-sign) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
