@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0026-remove-duplicates-from-sorted-array) |
 | [0054-spiral-matrix](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0119-pascals-triangle-ii) |
 | [0169-majority-element](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0169-majority-element) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0015-3sum) |
 | [0018-4sum](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0283-move-zeroes) |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0015-3sum) |
 | [0018-4sum](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0018-4sum) |
+| [0075-sort-colors](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0075-sort-colors) |
 | [0169-majority-element](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0242-valid-anagram) |
@@ -147,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0455-assign-cookies) |
 ## String Matching
 |  |
@@ -224,4 +228,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0073-set-matrix-zeroes) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0075-sort-colors) |
 <!---LeetCode Topics End-->
