@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0119-pascals-triangle-ii) |
+| [0128-longest-consecutive-sequence](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0169-majority-element) |
 | [0189-rotate-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0189-rotate-array) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0073-set-matrix-zeroes) |
+| [0128-longest-consecutive-sequence](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0217-contains-duplicate) |
@@ -274,4 +276,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0493-reverse-pairs) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
