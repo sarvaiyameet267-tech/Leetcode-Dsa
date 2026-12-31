@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2032-largest-odd-number-in-string](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/2032-largest-odd-number-in-string) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/2106-find-greatest-common-divisor-of-array) |
 | [2556-convert-the-temperature](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/2556-convert-the-temperature) |
+| [3227-find-missing-and-repeated-values](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/3227-find-missing-and-repeated-values) |
 ## Array
 |  |
 | ------- |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1966-frequency-of-the-most-frequent-element](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1966-frequency-of-the-most-frequent-element) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/2106-find-greatest-common-divisor-of-array) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/2271-rearrange-array-elements-by-sign) |
+| [3227-find-missing-and-repeated-values](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/3227-find-missing-and-repeated-values) |
 ## Enumeration
 |  |
 | ------- |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0451-sort-characters-by-frequency) |
 | [0782-jewels-and-stones](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0782-jewels-and-stones) |
 | [1635-number-of-good-pairs](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1635-number-of-good-pairs) |
+| [3227-find-missing-and-repeated-values](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/3227-find-missing-and-repeated-values) |
 ## Counting
 |  |
 | ------- |
@@ -238,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0073-set-matrix-zeroes) |
+| [3227-find-missing-and-repeated-values](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/3227-find-missing-and-repeated-values) |
 ## Bubble Sort
 |  |
 | ------- |
