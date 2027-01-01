@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0189-rotate-array) |
 | [0204-count-primes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0204-count-primes) |
 | [0268-missing-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0268-missing-number) |
+| [0412-fizz-buzz](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0412-fizz-buzz) |
 | [0441-arranging-coins](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0441-arranging-coins) |
 | [0507-perfect-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0507-perfect-number) |
 | [1013-fibonacci-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1013-fibonacci-number) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0344-reverse-string) |
+| [0412-fizz-buzz](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0412-fizz-buzz) |
 | [0434-number-of-segments-in-a-string](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0434-number-of-segments-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0451-sort-characters-by-frequency) |
 | [0459-repeated-substring-pattern](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0459-repeated-substring-pattern) |
@@ -262,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0054-spiral-matrix) |
+| [0412-fizz-buzz](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0412-fizz-buzz) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/2271-rearrange-array-elements-by-sign) |
 ## Matrix
 |  |
