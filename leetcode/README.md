@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0493-reverse-pairs) |
 | [0560-subarray-sum-equals-k](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0560-subarray-sum-equals-k) |
+| [0792-binary-search](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0792-binary-search) |
 | [1635-number-of-good-pairs](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1635-number-of-good-pairs) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1878-check-if-array-is-sorted-and-rotated) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1966-frequency-of-the-most-frequent-element) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0350-intersection-of-two-arrays-ii) |
 | [0493-reverse-pairs](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0493-reverse-pairs) |
+| [0792-binary-search](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0792-binary-search) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1966-frequency-of-the-most-frequent-element) |
 ## Sliding Window
 |  |
