@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0189-rotate-array) |
 | [0204-count-primes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0204-count-primes) |
 | [0268-missing-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0268-missing-number) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0073-set-matrix-zeroes) |
@@ -269,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/0073-set-matrix-zeroes) |
 | [3227-find-missing-and-repeated-values](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/3227-find-missing-and-repeated-values) |
