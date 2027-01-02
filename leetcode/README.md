@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1408-find-the-smallest-divisor-given-a-threshold](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1408-find-the-smallest-divisor-given-a-threshold) |
 | [1605-minimum-number-of-days-to-make-m-bouquets](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1605-minimum-number-of-days-to-make-m-bouquets) |
 | [1635-number-of-good-pairs](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1635-number-of-good-pairs) |
+| [1646-kth-missing-positive-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1646-kth-missing-positive-number) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1878-check-if-array-is-sorted-and-rotated) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1966-frequency-of-the-most-frequent-element) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/2106-find-greatest-common-divisor-of-array) |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1056-capacity-to-ship-packages-within-d-days](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1056-capacity-to-ship-packages-within-d-days) |
 | [1408-find-the-smallest-divisor-given-a-threshold](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1408-find-the-smallest-divisor-given-a-threshold) |
 | [1605-minimum-number-of-days-to-make-m-bouquets](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1605-minimum-number-of-days-to-make-m-bouquets) |
+| [1646-kth-missing-positive-number](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1646-kth-missing-positive-number) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/sarvaiyameet267-tech/Leetcode-Dsa/tree/master/LeetCode/1966-frequency-of-the-most-frequent-element) |
 ## Sliding Window
 |  |
